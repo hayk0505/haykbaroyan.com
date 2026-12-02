@@ -35,8 +35,8 @@ describe('data files', () => {
     expect(LANGUAGES.length).toBe(3);
   });
 
-  it('has 2 project entries with required fields', () => {
-    expect(PROJECT_ENTRIES.length).toBe(2);
+  it('has 3 project entries with required fields', () => {
+    expect(PROJECT_ENTRIES.length).toBe(3);
     for (const entry of PROJECT_ENTRIES) {
       expect(entry.heading).toBeTruthy();
       expect(entry.description).toBeTruthy();

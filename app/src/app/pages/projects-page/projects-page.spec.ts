@@ -19,6 +19,6 @@ describe('ProjectsPage', () => {
   });
 
   it('renders one project card per entry in PROJECT_ENTRIES', () => {
-    expect(fixture.nativeElement.querySelectorAll('app-project-card').length).toBe(2);
+    expect(fixture.nativeElement.querySelectorAll('app-project-card').length).toBe(3);
   });
 });

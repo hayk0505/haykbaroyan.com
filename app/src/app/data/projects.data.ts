@@ -49,4 +49,21 @@ export const PROJECT_ENTRIES: ProjectEntry[] = [
     screenshotCaption: '[ screenshot — live detection demo ]',
     imageSrc: '/assets/eu-deepfake-detection-image.png',
   },
+  {
+    statusLabel: 'RELEASED · OPEN SOURCE',
+    heading: 'PlainStart',
+    description:
+      'A plain, fast Start menu for Windows 11 in the classic Windows 10 style — a rail of shortcuts, every app from A to Z and pinned tiles in named groups and pages. It opens with the Win key or the Start button, on any taskbar edge, and runs as one normal program: no admin rights, no driver or service, nothing injected into Explorer, no network access. Open source under MIT.',
+    tags: ['C#', 'WPF', '.NET 10', 'xUnit'],
+    linkHref: 'https://github.com/hayk0505/PlainStart/releases/latest',
+    repoHref: 'https://github.com/hayk0505/PlainStart',
+    routerLink: '',
+    external: true,
+    imageSide: 'right',
+    variant: 'dark',
+    previewUrl: 'github.com/hayk0505/PlainStart',
+    ctaLabel: 'Download for Windows',
+    screenshotCaption: '[ screenshot — PlainStart Start menu ]',
+    imageSrc: '/assets/PlainStart-image.png',
+  },
 ];
